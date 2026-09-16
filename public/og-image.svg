@@ -42,7 +42,7 @@
     
     <!-- Text part -->
     <g transform="translate(520, 240)">
-      <text font-family="'Avenir Next', 'SF Pro Display', sans-serif" font-weight="800" font-size="84" fill="#ffffff" letter-spacing="-0.02em">
+      <text font-family="'Avenir Next', 'SF Pro Display', sans-serif" font-weight="800" font-size="74" fill="#ffffff" letter-spacing="-0.02em">
         Noise <tspan fill="url(#g)">Generator</tspan>
       </text>
       <text y="75" font-family="'Avenir Next', 'SF Pro Display', sans-serif" font-weight="500" font-size="32" fill="#7aa8ff" opacity="0.9">

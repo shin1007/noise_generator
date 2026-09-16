@@ -2,7 +2,7 @@
 
 シンプルな colored noise と binaural beats の PWA です。Vercel 配備を前提に、依存を増やしすぎない最小構成で実装しています。
 
-公開URL（想定）: https://noise-generator-pwa.vercel.app/
+公開URL: https://noise-generator-alpha.vercel.app/
 
 ## 目的
 
